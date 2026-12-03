@@ -1,0 +1,23 @@
+NUR SINOV VERSIYASI — FUNKSIYALAR HOLATI
+
+Tayyorlangan manba kod:
+- Ovozli buyruqni qabul qilish (tugma orqali)
+- TTS javob
+- Ilovalarni ochish
+- Kamera/video intent
+- Kontakt tanlash va dialer
+- SMS compose oynasi
+- Fonar
+- Budilnik va sozlamalar
+- Floating bubble
+- GitHub Actions orqali APK yig'ish workflow'i
+
+Hali bajarilmagan:
+- Faqat egasining ovozini ishonchli biometrik aniqlash
+- Wake word "NUR" va ekran o'chiq paytda tinglash
+- Kiruvchi SMS'larni o'qish
+- Haqiqiy offline AI
+- Qurilmada real sinov
+
+Ovoz tanish matnni aniqlash bilan bir xil emas. Ushbu versiyani
+"faqat egasining ovozi" himoyasi bor deb ishlatmang.
