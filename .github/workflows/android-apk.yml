@@ -6,6 +6,7 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+
     steps:
       - uses: actions/checkout@v4
 
@@ -20,13 +21,16 @@ jobs:
 
       - name: Extract NUR project
         run: |
-          unzip -q NUR_Sinov_Loyihasi-1.zip -d extracted
+          ZIP_FILE=$(find . -maxdepth 1 -iname '*JVM17*.zip' | head -n 1)
+          test -n "$ZIP_FILE"
+          unzip -q "$ZIP_FILE" -d extracted
 
       - name: Build APK
         run: |
-          gradle --no-daemon -p extracted/NUR_Test_Project assembleDebug
+          gradle --no-daemon -p extracted assembleDebug
 
       - uses: actions/upload-artifact@v4
         with:
           name: NUR-APK
-          path: extracted/NUR_Test_Project/app/build/outputs/apk/debug/app-debug.apk
+          path: extracted/app/build/outputs/apk/debug/app-debug.apk
+          
